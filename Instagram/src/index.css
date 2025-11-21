@@ -1,0 +1,279 @@
+.w-20 {
+    width: 20%;
+}
+
+.w-30 {
+    width: 30%;
+}
+
+.logo-text {
+    width: 90px;
+}
+
+.bi {
+    margin-right: 10px;
+}
+
+.story {
+    height: 65px;
+}
+
+.db {
+    height: 30px;
+    margin-right: 5px;
+}
+
+
+/* Default (large screens) */
+.sidebar {
+    width: 240px;
+    border-right: 1px solid #ddd;
+}
+
+.side-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.logo-icon {
+    display: none;
+    /* hide small icon on big screens */
+}
+
+/* Hide text on small screens */
+@media (max-width: 900px) {
+    .sidebar {
+        width: 70px;
+    }
+
+    .side-item span {
+        display: none;
+    }
+
+    .side-item {
+        justify-content: center;
+    }
+
+    .logo-text {
+        display: none;
+    }
+
+    .logo-icon {
+        display: block;
+        /* show small logo */
+        width: 40px;
+        margin-bottom: 20px;
+        margin-left: 15px;
+    }
+}
+
+.post-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 8px 12px;
+}
+
+.left-icons i {
+    margin-right: 15px;
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+.right-icon i {
+    font-size: 1.4rem;
+    cursor: pointer;
+}
+
+/* Show normally on large screens */
+.suggestions {
+    display: block;
+}
+
+/* Hide on small screens */
+@media (max-width: 900px) {
+    .suggestions {
+        display: none;
+    }
+}
+
+.suggestions h5 {
+    font-size: 16px;
+    margin-top: 3px;
+}
+
+.suggestions .db {
+    margin-top: 0px !important;
+}
+
+.gradient-border {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(45deg, #ff00ff, #ff6600, #ffcc00);
+}
+
+.story-container {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    /* horizontal scroll */
+    padding: 10px;
+    scrollbar-width: none;
+    /* hide scrollbar in Firefox */
+}
+
+.story-container::-webkit-scrollbar {
+    display: none;
+    /* hide scrollbar in Chrome/Safari */
+}
+
+.story-item {
+    flex: 0 0 auto;
+    /* prevent wrapping, keep items in row */
+    text-align: center;
+}
+
+.story-dp-wrapper {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    padding: 2px;
+    background: conic-gradient(#ff00ff 0deg,
+            #ff6600 120deg,
+            #ffcc00 240deg,
+            #ff00ff 360deg);
+    /* smooth blend of 3 colors */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+
+.story-dp {
+    width: 73px;
+    height: 73px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid white;
+    /* optional inner border */
+}
+
+
+.story-username {
+    margin-top: 5px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+    /* prevent username from wrapping */
+    overflow: hidden;
+    text-overflow: ellipsis;
+    /* truncate if too long */
+}
+
+.profile-container {
+    display: flex;
+    justify-content: flex-start;
+    margin-top: 40px;
+}
+
+.profile-wrapper {
+    display: flex;
+    gap: 80px;
+    align-items: flex-start;
+}
+
+.profile-left {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-right {
+    display: flex;
+    flex-direction: column;
+}
+
+.username-row {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.counts-row {
+    display: flex;
+    gap: 25px;
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+.counts-row span {
+    font-weight: 400;
+}
+
+.bio {
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: left;
+    max-width: 160px;
+}
+
+
+/* From Uiverse.io by barisdogansutcu */
+.profile-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-image: linear-gradient(to top, #d03060 0%, #130867 100%);
+    border: solid 3px transparent;
+    background-clip: padding-box;
+    box-shadow: 0px 0px 0px 3px #ffffff00;
+    color: white;
+    min-height: 37px;
+    padding: 0 13px 0 13px;
+    border-radius: 50px;
+    transition: all .5s ease;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+.profile-button:active {
+    transform: scale(.9);
+    transition: all 100ms ease;
+}
+
+.profile-button:hover {
+    box-shadow: 0px 0px 0px 3px #b83086;
+}
+
+.profile-button svg {
+    width: 20px;
+}
+
+
+.follow-profile {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.cursor-pointer:hover {
+    cursor: pointer;
+}

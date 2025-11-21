@@ -1,0 +1,227 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "swathi_codes",
+        "profile_pic": "/assets/profile1.png"
+      },
+      "image": "/assets/post1.png",
+      "caption": "Started working on my Instagram clone today! 🚀",
+      "likes": 220,
+      "comments": [
+        {
+          "user": "tech_trends",
+          "comment": "Wooow amazing 🔥"
+        },
+        {
+          "user": "foodielife",
+          "comment": "Excited to see the final result!"
+        }
+      ],
+      "timestamp": "2025-11-20T10:20:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "tech_trends",
+        "profile_pic": "/assets/profile2.png"
+      },
+      "image": "/assets/post2.png",
+      "caption": "New smartphone launched today! 👀📱🔥",
+      "likes": 850,
+      "comments": [
+        {
+          "user": "swathi_codes",
+          "comment": "Looks so cool 😍"
+        },
+        {
+          "user": "foodielife",
+          "comment": "Specs review pls!"
+        }
+      ],
+      "timestamp": "2025-11-19T15:45:00Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "foodielife",
+        "profile_pic": "/assets/profile3.png"
+      },
+      "image": "/assets/post3.png",
+      "caption": "Made this pasta today 😋🍝",
+      "likes": 320,
+      "comments": [
+        {
+          "user": "swathi_codes",
+          "comment": "Looks so yummy 😍"
+        },
+        {
+          "user": "tech_trends",
+          "comment": "You should start a YouTube channel!"
+        }
+      ],
+      "timestamp": "2025-11-17T14:20:00Z"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "travel_diaries",
+        "profile_pic": "/assets/profile4.png"
+      },
+      "image": "/assets/post4.png",
+      "caption": "Golden hour in Goa 🌅✨ #travelvibes",
+      "likes": 610,
+      "comments": [
+        {
+          "user": "swathi_codes",
+          "comment": "Beautiful shot! 😍"
+        },
+        {
+          "user": "foodielife",
+          "comment": "I want to visit too!"
+        }
+      ],
+      "timestamp": "2025-11-16T18:10:00Z"
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "username": "swathi_codes",
+    "profile_pic": "/assets/profile1.png"
+  },
+  "suggestions": [
+    {
+      "id": "101",
+      "username": "swathi_codes",
+      "profile_pic": "/assets/profile1.png"
+    },
+    {
+      "id": "102",
+      "username": "tech_trends",
+      "profile_pic": "/assets/profile2.png"
+    },
+    {
+      "id": "103",
+      "username": "foodielife",
+      "profile_pic": "/assets/profile3.png"
+    },
+    {
+      "id": "104",
+      "username": "travel_diaries",
+      "profile_pic": "/assets/profile4.png"
+    },
+    {
+      "id": "105",
+      "username": "anna_martin",
+      "profile_pic": "/assets/profile5.jpg"
+    },
+    {
+      "id": "106",
+      "username": "Digital_Learnzone",
+      "profile_pic": "/assets/profile6.png"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "urban.capture",
+        "profile_pic": "/assets/profile7.png"
+      },
+      "image": "/assets/story1.png"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "tech_trends",
+        "profile_pic": "/assets/profile2.png"
+      },
+      "image": "/assets/story2.png"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "foodielife",
+        "profile_pic": "/assets/profile3.png"
+      },
+      "image": "/assets/story3.png"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "travel_diaries",
+        "profile_pic": "/assets/profile4.png"
+      },
+      "image": "/assets/story4.png"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 105,
+        "username": "Digita_Learnzone",
+        "profile_pic": "/assets/profile5.jpg"
+      },
+      "image": "/assets/story5.png"
+    },
+    {
+      "id": "6",
+      "user": {
+        "id": 106,
+        "username": "anna_martin",
+        "profile_pic": "/assets/profile6.png"
+      },
+      "image": "/assets/story6.png"
+    }
+  ],
+  "followers": [
+    {
+      "id": "1001",
+      "username": "urban.capture",
+      "profile_pic": "/assets/profile7.png"
+    },
+    {
+      "id": "1002",
+      "username": "aarav_sharma",
+      "profile_pic": "/assets/profile2.png"
+    },
+    {
+      "id": "1005",
+      "username": "Digita_Learnzone",
+      "profile_pic": "/assets/profile5.jpg"
+    },
+    {
+      "id": "1001",
+      "username": "swathi_codes",
+      "profile_pic": "/assets/profile1.png"
+    },
+    {
+      "id": "1002",
+      "username": "tech_trends",
+      "profile_pic": "/assets/profile2.png"
+    },
+    {
+      "id": "1003",
+      "username": "foodielife",
+      "profile_pic": "/assets/profile3.png"
+    },
+    {
+      "id": "105",
+      "username": "anna_martin",
+      "profile_pic": "/assets/profile5.jpg"
+    },
+    {
+      "id": "106",
+      "username": "Digital_Learnzone",
+      "profile_pic": "/assets/profile6.png"
+    }
+  ]
+}
